@@ -1,0 +1,639 @@
+Model,Brand,Sales,Engine_CC,Price,Year,Fuel_Type,Transmission,Mileage
+Chevrolet Equinox,Chevrolet,1903,5000,44155,2019,Electric,CVT,105.22
+Ford Explorer,Ford,1371,3000,58964,2019,Electric,Manual,91.77
+Chevrolet Equinox,Chevrolet,1127,1800,60708,2018,Petrol,Manual,23.79
+Tesla Model Y,Tesla,618,1500,68885,2018,Electric,Manual,100.94
+Honda Accord,Honda,1145,2000,27790,2021,Hybrid,CVT,22.54
+Mazda CX-5,Mazda,1470,1500,21553,2021,Petrol,CVT,16.86
+Ford F-150,Ford,1014,1800,47969,2021,Petrol,CVT,22.49
+Mazda CX-5,Mazda,224,2000,37865,2024,Hybrid,Manual,21.24
+Ford Mustang,Ford,363,3500,72235,2022,Electric,CVT,110.31
+Kia Optima,Kia,1053,3000,64435,2024,Hybrid,Automatic,22.55
+GMC Sierra,GMC,597,1800,34981,2024,Petrol,Manual,24.97
+Tesla Model 3,Tesla,610,5000,69244,2022,Hybrid,Automatic,27.81
+Ford F-150,Ford,631,3000,48910,2021,Electric,CVT,116.8
+Kia Sportage,Kia,294,4000,81383,2023,Diesel,Manual,23.28
+Kia Sportage,Kia,1754,3000,42327,2018,Diesel,Manual,24.02
+GMC Sierra,GMC,362,3000,43604,2019,Hybrid,CVT,24.06
+Honda Accord,Honda,589,5000,60074,2023,Electric,Manual,116.28
+Ford F-150,Ford,1081,5000,100724,2024,Diesel,Manual,22.26
+Ford Explorer,Ford,1900,2400,40797,2018,Diesel,Automatic,21.63
+Honda Accord,Honda,1516,1200,33987,2020,Diesel,CVT,20.17
+Nissan Rogue,Nissan,1011,4000,50122,2022,Hybrid,Manual,23.7
+Nissan Rogue,Nissan,1350,3500,43897,2022,Diesel,Manual,18.02
+Tesla Model 3,Tesla,337,1800,56213,2018,Electric,CVT,87.81
+Ford F-150,Ford,931,2400,52023,2018,Diesel,Automatic,13.6
+Kia Optima,Kia,853,1500,31851,2022,Hybrid,Manual,24.4
+Tesla Model Y,Tesla,458,1800,49053,2021,Hybrid,Automatic,29.78
+Hyundai Elantra,Hyundai,925,3000,58958,2022,Electric,Manual,107.14
+Ford F-150,Ford,1659,5000,42468,2019,Hybrid,CVT,24.82
+Hyundai Elantra,Hyundai,1861,3000,66309,2022,Hybrid,Automatic,20.77
+Honda Accord,Honda,792,2400,49424,2021,Hybrid,Automatic,30.34
+Toyota Prius,Toyota,556,3000,40533,2020,Hybrid,CVT,31.03
+Toyota Prius,Toyota,1551,2400,38247,2018,Petrol,Automatic,16.35
+Toyota Prius,Toyota,516,4000,75484,2021,Diesel,Manual,17.96
+Honda Accord,Honda,131,3500,52127,2024,Hybrid,Automatic,22.24
+Tesla Model Y,Tesla,448,1800,72295,2024,Hybrid,Automatic,20.72
+Kia Sportage,Kia,531,1500,54889,2018,Electric,Automatic,99.51
+Ford Explorer,Ford,1136,2000,26003,2020,Electric,CVT,82.02
+Chevrolet Equinox,Chevrolet,326,3500,37634,2020,Diesel,CVT,12.63
+Mazda CX-5,Mazda,2144,2000,60629,2023,Diesel,Automatic,23.48
+Kia Sportage,Kia,800,3500,50729,2023,Petrol,CVT,16.23
+Tesla Model 3,Tesla,507,5000,86435,2021,Hybrid,Automatic,21.9
+Ford F-150,Ford,389,1500,69010,2022,Hybrid,CVT,21.53
+Nissan Rogue,Nissan,930,2400,38051,2023,Diesel,Manual,16.03
+Tesla Model 3,Tesla,224,1500,69116,2022,Electric,CVT,92.81
+Kia Optima,Kia,1406,1200,24345,2020,Petrol,Manual,17.39
+Chevrolet Equinox,Chevrolet,1344,2000,40472,2019,Electric,Manual,104.07
+Toyota RAV4,Toyota,286,3000,43946,2022,Hybrid,CVT,22.6
+Toyota RAV4,Toyota,1153,2400,35229,2024,Hybrid,Automatic,31.6
+Tesla Model 3,Tesla,627,1800,67102,2024,Electric,Manual,100.9
+Tesla Model Y,Tesla,1131,2000,86865,2020,Hybrid,CVT,30.58
+Ford F-150,Ford,292,1200,44815,2022,Hybrid,CVT,34.36
+Tesla Model Y,Tesla,370,3500,95443,2019,Electric,Automatic,83.28
+Hyundai Elantra,Hyundai,1152,4000,39465,2024,Diesel,Automatic,24.39
+Kia Optima,Kia,635,2400,35715,2023,Diesel,CVT,14.67
+Tesla Model Y,Tesla,347,2400,74212,2021,Electric,CVT,96.85
+Ford F-150,Ford,1345,1800,58326,2019,Electric,CVT,103.11
+Ford Mustang,Ford,1004,1200,30204,2023,Electric,Manual,118.09
+Honda Accord,Honda,683,5000,45176,2018,Petrol,Automatic,15.09
+Kia Sportage,Kia,1260,2400,43437,2019,Diesel,CVT,23.42
+Kia Optima,Kia,416,2400,32305,2021,Petrol,CVT,22.43
+Toyota Prius,Toyota,1114,1800,21510,2021,Hybrid,Manual,29.5
+Chevrolet Equinox,Chevrolet,2101,1200,32703,2018,Petrol,Automatic,13.41
+Ford Explorer,Ford,1339,3500,82057,2020,Hybrid,CVT,21.84
+GMC Sierra,GMC,522,3500,53816,2019,Hybrid,Automatic,33.87
+Nissan Rogue,Nissan,1348,1800,32103,2023,Petrol,Automatic,21.85
+Nissan Rogue,Nissan,1697,3500,60076,2018,Electric,CVT,101.57
+Kia Optima,Kia,1389,4000,55317,2019,Diesel,CVT,21.56
+Ford Explorer,Ford,824,3000,48126,2024,Hybrid,Manual,24.06
+Hyundai Elantra,Hyundai,162,2400,33809,2018,Diesel,Automatic,21.65
+Kia Sportage,Kia,853,1200,33654,2024,Electric,Manual,99.44
+Chevrolet Equinox,Chevrolet,793,1500,44174,2018,Electric,Automatic,87.26
+Kia Optima,Kia,519,2000,40490,2020,Hybrid,Automatic,22.08
+Ford F-150,Ford,1386,5000,62806,2018,Hybrid,Manual,29.54
+GMC Sierra,GMC,674,1800,36994,2023,Hybrid,Automatic,30.15
+Toyota RAV4,Toyota,1632,4000,67256,2019,Hybrid,CVT,23.32
+Ford F-150,Ford,714,1500,40807,2018,Petrol,Automatic,22.61
+Ford F-150,Ford,768,2000,32971,2018,Petrol,Automatic,15.69
+Hyundai Elantra,Hyundai,1771,1500,33123,2024,Petrol,Manual,18.65
+Ford F-150,Ford,885,5000,60857,2018,Diesel,CVT,21.36
+Tesla Model 3,Tesla,334,1200,47569,2023,Petrol,Automatic,23.0
+GMC Sierra,GMC,721,4000,39053,2021,Petrol,Manual,12.34
+Toyota RAV4,Toyota,1460,3000,26063,2021,Electric,CVT,116.47
+Ford F-150,Ford,1307,5000,40135,2022,Diesel,Automatic,23.28
+Ford Explorer,Ford,1675,4000,49699,2023,Electric,CVT,104.99
+GMC Sierra,GMC,1776,1200,33665,2024,Electric,CVT,84.43
+Hyundai Elantra,Hyundai,575,2400,52651,2020,Diesel,Automatic,19.99
+Toyota RAV4,Toyota,1304,1500,31733,2020,Hybrid,CVT,24.63
+Hyundai Elantra,Hyundai,1479,2400,45695,2024,Petrol,Manual,16.79
+Hyundai Elantra,Hyundai,1050,1800,72392,2024,Hybrid,Manual,22.55
+Kia Optima,Kia,804,5000,75498,2021,Hybrid,Manual,27.93
+Ford F-150,Ford,1876,2400,44461,2022,Electric,Manual,105.56
+Chevrolet Equinox,Chevrolet,750,1200,37029,2022,Petrol,Manual,20.22
+Honda Accord,Honda,308,1500,37668,2020,Diesel,Manual,20.73
+Ford Explorer,Ford,311,1800,63135,2020,Hybrid,CVT,20.91
+Ford Explorer,Ford,1280,1500,60792,2024,Electric,Manual,103.68
+Toyota RAV4,Toyota,1998,3500,41441,2023,Electric,CVT,99.44
+Chevrolet Equinox,Chevrolet,238,1800,67865,2022,Petrol,Manual,19.95
+Toyota Prius,Toyota,475,3500,62809,2022,Hybrid,CVT,33.34
+Ford F-150,Ford,1073,2400,29476,2021,Diesel,Manual,13.63
+Mazda CX-5,Mazda,533,1800,35623,2018,Hybrid,Manual,22.31
+GMC Sierra,GMC,857,1500,56276,2018,Hybrid,CVT,24.75
+Mazda CX-5,Mazda,2140,3500,37849,2023,Hybrid,Manual,20.63
+Ford Mustang,Ford,493,2400,60770,2021,Hybrid,Manual,33.0
+Honda Accord,Honda,1166,2000,74721,2021,Electric,CVT,110.01
+Tesla Model Y,Tesla,93,1500,46491,2024,Electric,Automatic,100.87
+Nissan Rogue,Nissan,1567,1800,58210,2021,Electric,Automatic,87.12
+Mazda CX-5,Mazda,365,1800,52044,2019,Hybrid,Manual,28.22
+Mazda CX-5,Mazda,1127,4000,75228,2021,Hybrid,Automatic,33.18
+Mazda CX-5,Mazda,1524,5000,42545,2019,Electric,Automatic,100.09
+Ford F-150,Ford,273,3500,38037,2021,Diesel,Manual,24.72
+Kia Optima,Kia,1837,3000,42596,2021,Diesel,Manual,24.3
+Hyundai Elantra,Hyundai,169,2000,33713,2019,Hybrid,CVT,26.72
+Nissan Rogue,Nissan,301,3500,34705,2018,Hybrid,Automatic,33.23
+Tesla Model Y,Tesla,676,3500,54397,2021,Diesel,Automatic,19.28
+Tesla Model 3,Tesla,540,1500,49175,2024,Petrol,Automatic,24.13
+Honda Accord,Honda,721,2000,57285,2021,Electric,Automatic,93.22
+Kia Sportage,Kia,355,4000,44587,2021,Diesel,Manual,19.43
+Tesla Model 3,Tesla,327,3500,84744,2023,Diesel,Manual,16.78
+Toyota Prius,Toyota,2046,4000,40285,2019,Diesel,CVT,17.12
+Tesla Model Y,Tesla,97,2400,82175,2018,Petrol,CVT,17.05
+Ford Explorer,Ford,433,3500,44894,2024,Diesel,CVT,12.26
+Hyundai Elantra,Hyundai,600,3500,47736,2024,Petrol,CVT,22.56
+Nissan Rogue,Nissan,581,3500,65611,2020,Electric,CVT,112.41
+Toyota RAV4,Toyota,860,2000,35932,2020,Diesel,Automatic,16.08
+Hyundai Elantra,Hyundai,1646,1500,47489,2018,Petrol,Manual,20.24
+Tesla Model Y,Tesla,606,3500,81842,2019,Electric,Automatic,108.16
+Mazda CX-5,Mazda,351,3000,55686,2022,Electric,CVT,82.55
+Honda Accord,Honda,1542,5000,68124,2021,Petrol,Manual,22.92
+Tesla Model 3,Tesla,406,1200,73011,2019,Petrol,CVT,20.75
+Ford Explorer,Ford,1472,1800,27598,2022,Diesel,Manual,15.82
+Nissan Rogue,Nissan,1648,4000,46893,2023,Hybrid,Automatic,28.28
+Honda Accord,Honda,1544,2400,64253,2024,Petrol,Manual,19.8
+Nissan Rogue,Nissan,202,2400,56979,2020,Petrol,Automatic,18.7
+Tesla Model Y,Tesla,787,1500,60919,2018,Electric,Automatic,94.96
+Tesla Model 3,Tesla,427,2400,81556,2021,Electric,Automatic,100.02
+Honda Accord,Honda,294,5000,76015,2024,Hybrid,Manual,30.63
+Hyundai Elantra,Hyundai,341,3500,27734,2018,Electric,Manual,114.64
+Nissan Rogue,Nissan,666,3000,47988,2023,Diesel,Manual,20.7
+Mazda CX-5,Mazda,2024,2000,44994,2022,Petrol,Automatic,21.74
+Ford Mustang,Ford,534,5000,54025,2021,Electric,Manual,113.5
+Ford F-150,Ford,618,1800,52144,2019,Electric,Manual,87.01
+Tesla Model Y,Tesla,161,1500,96041,2023,Electric,Automatic,119.23
+Toyota Prius,Toyota,153,3000,49831,2023,Electric,Manual,95.28
+Kia Optima,Kia,1125,3000,70134,2022,Electric,Automatic,112.17
+Toyota RAV4,Toyota,501,5000,52559,2019,Petrol,CVT,24.74
+Ford Mustang,Ford,570,2000,41126,2018,Diesel,Automatic,23.58
+Nissan Rogue,Nissan,984,2000,62930,2021,Petrol,CVT,23.09
+Mazda CX-5,Mazda,228,2400,56673,2020,Hybrid,Automatic,22.27
+Chevrolet Equinox,Chevrolet,846,3000,51942,2020,Hybrid,Manual,29.17
+Kia Sportage,Kia,895,1500,28628,2021,Petrol,Manual,12.45
+Ford F-150,Ford,1114,3000,32422,2021,Petrol,Automatic,21.23
+Mazda CX-5,Mazda,1459,5000,55342,2020,Electric,Automatic,87.24
+Toyota Prius,Toyota,282,1200,49530,2023,Electric,Manual,112.0
+Kia Sportage,Kia,414,2400,53515,2023,Petrol,Automatic,18.44
+Honda Accord,Honda,2275,2400,64894,2022,Hybrid,Automatic,21.74
+Honda Accord,Honda,1893,1200,26202,2019,Electric,Manual,106.81
+Ford F-150,Ford,1856,2400,35244,2019,Electric,Manual,108.43
+Chevrolet Equinox,Chevrolet,566,4000,76771,2018,Diesel,CVT,23.96
+Kia Optima,Kia,862,3500,57101,2018,Diesel,Manual,15.5
+Chevrolet Equinox,Chevrolet,240,3000,37285,2021,Petrol,Automatic,18.89
+Hyundai Elantra,Hyundai,1746,1500,38047,2023,Hybrid,Manual,33.96
+Ford Explorer,Ford,604,2400,61838,2020,Petrol,CVT,23.56
+Kia Optima,Kia,963,5000,56204,2024,Diesel,Automatic,22.75
+Ford Explorer,Ford,1780,4000,53878,2018,Electric,CVT,94.55
+Ford Mustang,Ford,439,3500,34262,2018,Hybrid,Manual,25.89
+Honda Accord,Honda,2340,3500,49234,2021,Electric,Automatic,114.72
+Toyota Prius,Toyota,656,1800,33486,2024,Diesel,CVT,13.68
+Ford Mustang,Ford,1091,5000,64270,2021,Electric,Manual,92.53
+Nissan Rogue,Nissan,712,2400,37696,2024,Petrol,Automatic,21.49
+Ford Mustang,Ford,1804,1800,34530,2020,Petrol,CVT,17.4
+Chevrolet Equinox,Chevrolet,1339,2000,25929,2023,Electric,Manual,100.36
+Ford Explorer,Ford,332,2000,52982,2021,Diesel,CVT,16.64
+Ford Mustang,Ford,2321,3000,40411,2024,Electric,Automatic,91.97
+Mazda CX-5,Mazda,844,3000,36923,2023,Hybrid,Manual,31.66
+Kia Optima,Kia,233,5000,60793,2018,Petrol,Automatic,21.61
+Ford Mustang,Ford,493,1200,24944,2018,Electric,Automatic,84.34
+Ford F-150,Ford,1522,1200,31968,2020,Electric,Manual,107.7
+Ford Mustang,Ford,2153,1500,48635,2021,Hybrid,Manual,31.85
+Toyota Prius,Toyota,394,3500,35774,2021,Petrol,CVT,14.31
+Mazda CX-5,Mazda,1001,3500,60185,2021,Petrol,Manual,17.37
+Mazda CX-5,Mazda,1601,2400,38854,2018,Diesel,CVT,23.79
+Mazda CX-5,Mazda,2012,1200,46152,2023,Electric,Automatic,86.1
+Kia Optima,Kia,810,1200,31445,2022,Electric,CVT,104.0
+Ford F-150,Ford,1062,1800,32989,2022,Hybrid,Automatic,24.87
+Toyota Prius,Toyota,364,1200,29111,2023,Petrol,Manual,16.7
+Kia Sportage,Kia,231,2000,38059,2020,Diesel,Manual,16.21
+Kia Sportage,Kia,1018,2400,46951,2018,Hybrid,Manual,22.73
+Ford Mustang,Ford,2291,1800,38988,2022,Hybrid,Manual,31.09
+Ford Explorer,Ford,1504,3000,44419,2024,Hybrid,CVT,21.94
+Ford Mustang,Ford,1530,1800,53758,2019,Petrol,Manual,21.15
+GMC Sierra,GMC,925,3500,34733,2021,Electric,Automatic,107.15
+Toyota RAV4,Toyota,346,2400,54445,2020,Hybrid,Manual,26.15
+Mazda CX-5,Mazda,263,3000,45391,2024,Electric,CVT,85.51
+Nissan Rogue,Nissan,599,2400,31764,2018,Hybrid,CVT,29.58
+Ford F-150,Ford,1765,1200,61393,2019,Hybrid,Automatic,27.19
+Kia Optima,Kia,1232,3000,55016,2019,Hybrid,CVT,24.12
+GMC Sierra,GMC,293,2400,49510,2022,Diesel,CVT,23.99
+Toyota Prius,Toyota,1777,2400,47794,2019,Diesel,Manual,24.97
+Ford Explorer,Ford,666,2400,64233,2021,Diesel,CVT,19.3
+Ford Explorer,Ford,1106,2400,23455,2024,Electric,CVT,98.2
+Chevrolet Equinox,Chevrolet,2339,1800,45909,2020,Petrol,CVT,14.27
+Tesla Model 3,Tesla,654,1800,59016,2018,Petrol,CVT,24.84
+GMC Sierra,GMC,1214,4000,73925,2022,Petrol,CVT,23.49
+Mazda CX-5,Mazda,795,1800,33567,2020,Petrol,Manual,16.94
+Toyota Prius,Toyota,923,1500,44053,2021,Electric,Automatic,81.89
+Ford F-150,Ford,1551,3000,59119,2023,Diesel,Automatic,17.62
+Tesla Model Y,Tesla,777,3000,69608,2022,Electric,Manual,100.83
+Mazda CX-5,Mazda,398,3000,53535,2023,Electric,Manual,101.0
+Mazda CX-5,Mazda,247,4000,75012,2023,Diesel,CVT,23.83
+Toyota RAV4,Toyota,1361,1200,40540,2019,Hybrid,CVT,20.24
+Ford Explorer,Ford,2025,1800,34193,2019,Electric,Automatic,110.39
+Hyundai Elantra,Hyundai,958,5000,52699,2024,Electric,Manual,89.47
+Ford Explorer,Ford,554,1200,31006,2023,Electric,Manual,106.19
+Toyota RAV4,Toyota,748,1500,37798,2021,Hybrid,Manual,31.84
+Nissan Rogue,Nissan,706,2000,62840,2019,Petrol,Manual,12.67
+Ford Explorer,Ford,1379,1200,58540,2022,Diesel,Automatic,13.65
+Ford Mustang,Ford,1525,2000,41438,2018,Electric,CVT,93.93
+Chevrolet Equinox,Chevrolet,1521,2000,57740,2019,Hybrid,CVT,32.17
+Chevrolet Equinox,Chevrolet,332,1200,21065,2020,Hybrid,Manual,26.59
+Kia Sportage,Kia,388,2000,32883,2022,Petrol,Automatic,23.34
+GMC Sierra,GMC,287,3500,29873,2020,Diesel,Manual,18.18
+Kia Sportage,Kia,1069,3500,34362,2021,Diesel,Automatic,23.51
+Tesla Model Y,Tesla,327,3500,107894,2023,Hybrid,Manual,30.64
+Nissan Rogue,Nissan,616,3500,50839,2022,Hybrid,CVT,31.21
+Chevrolet Equinox,Chevrolet,1364,3500,51002,2023,Hybrid,Manual,27.69
+Toyota Prius,Toyota,1260,5000,72177,2024,Petrol,Manual,18.48
+Tesla Model 3,Tesla,592,3000,73786,2019,Hybrid,Manual,29.15
+GMC Sierra,GMC,396,1200,35776,2020,Hybrid,Automatic,28.71
+Ford F-150,Ford,1495,5000,67687,2022,Electric,Manual,83.23
+Honda Accord,Honda,1060,3500,47606,2018,Hybrid,CVT,27.57
+Hyundai Elantra,Hyundai,1290,1500,28469,2019,Petrol,Manual,23.58
+Ford F-150,Ford,2242,1800,43301,2021,Hybrid,Manual,31.5
+GMC Sierra,GMC,583,3000,42162,2022,Electric,CVT,80.56
+Nissan Rogue,Nissan,1872,3500,81141,2021,Petrol,Automatic,22.35
+Mazda CX-5,Mazda,1533,1200,34340,2021,Petrol,CVT,22.45
+Toyota Prius,Toyota,1889,3000,61842,2020,Hybrid,Manual,27.96
+Ford Mustang,Ford,1688,2400,46172,2022,Petrol,Automatic,17.19
+GMC Sierra,GMC,1278,3500,43703,2024,Petrol,Manual,15.82
+Chevrolet Equinox,Chevrolet,697,4000,74309,2022,Hybrid,CVT,24.73
+Nissan Rogue,Nissan,971,1800,73943,2020,Electric,Automatic,91.56
+Toyota RAV4,Toyota,1269,3500,66096,2022,Petrol,Manual,21.31
+Toyota Prius,Toyota,800,2000,48843,2019,Petrol,Automatic,18.48
+Honda Accord,Honda,1291,3500,48019,2022,Hybrid,Automatic,20.97
+GMC Sierra,GMC,853,1500,40580,2020,Petrol,CVT,15.76
+Tesla Model 3,Tesla,66,1200,70137,2024,Electric,Automatic,81.33
+Kia Sportage,Kia,1335,3000,38310,2019,Diesel,CVT,22.84
+Ford F-150,Ford,304,2000,45059,2024,Petrol,CVT,20.19
+Tesla Model Y,Tesla,360,1800,53654,2022,Electric,Automatic,105.22
+Tesla Model Y,Tesla,201,2000,92483,2019,Electric,Manual,98.13
+Hyundai Elantra,Hyundai,215,3500,34652,2024,Electric,Automatic,93.04
+GMC Sierra,GMC,1580,1500,35827,2022,Diesel,CVT,23.93
+Hyundai Elantra,Hyundai,1492,1500,63340,2022,Petrol,Manual,18.37
+Toyota Prius,Toyota,979,1800,47656,2024,Electric,CVT,110.32
+Tesla Model Y,Tesla,380,1200,76687,2018,Diesel,CVT,23.31
+Tesla Model 3,Tesla,940,4000,61090,2019,Diesel,Automatic,18.25
+Ford Mustang,Ford,484,1500,29867,2019,Diesel,CVT,24.64
+Honda Accord,Honda,1325,1200,63958,2022,Electric,Automatic,91.06
+Ford Mustang,Ford,1616,2000,36935,2018,Petrol,Manual,24.18
+Kia Sportage,Kia,1119,1200,29143,2019,Hybrid,Manual,23.37
+Nissan Rogue,Nissan,1625,2400,42085,2024,Diesel,Automatic,24.35
+GMC Sierra,GMC,2132,1200,29247,2019,Petrol,CVT,13.6
+Ford Mustang,Ford,622,3000,44317,2019,Petrol,CVT,15.46
+Hyundai Elantra,Hyundai,2187,2400,36707,2023,Diesel,Automatic,14.5
+Nissan Rogue,Nissan,1416,5000,60019,2019,Petrol,Manual,17.43
+Ford F-150,Ford,814,1800,42838,2023,Electric,CVT,106.49
+Ford F-150,Ford,2443,2400,46484,2023,Electric,Automatic,80.54
+Toyota Prius,Toyota,325,1200,29565,2020,Petrol,Automatic,16.62
+Chevrolet Equinox,Chevrolet,1706,3000,24239,2019,Petrol,Manual,24.58
+Toyota Prius,Toyota,987,1500,39002,2021,Electric,Manual,111.63
+Chevrolet Equinox,Chevrolet,403,5000,55834,2024,Electric,Manual,111.56
+Kia Optima,Kia,435,1200,30063,2022,Petrol,Manual,15.33
+Kia Optima,Kia,1685,1200,54105,2018,Hybrid,Automatic,32.02
+Toyota RAV4,Toyota,1018,4000,36671,2022,Petrol,CVT,21.72
+Kia Sportage,Kia,1612,5000,79434,2023,Diesel,CVT,18.29
+Toyota RAV4,Toyota,1879,5000,59712,2024,Petrol,Manual,15.55
+Honda Accord,Honda,1279,3500,65939,2020,Diesel,Automatic,16.9
+Honda Accord,Honda,894,4000,54382,2023,Petrol,CVT,23.72
+GMC Sierra,GMC,300,1500,25073,2024,Electric,CVT,102.85
+Chevrolet Equinox,Chevrolet,468,1800,23405,2023,Electric,CVT,98.55
+Tesla Model 3,Tesla,555,1800,35783,2023,Petrol,CVT,19.23
+Mazda CX-5,Mazda,2404,1800,54687,2020,Hybrid,CVT,30.76
+Honda Accord,Honda,510,5000,60757,2023,Electric,CVT,85.9
+Mazda CX-5,Mazda,2171,1200,20526,2018,Diesel,Automatic,12.61
+Tesla Model Y,Tesla,229,3500,99909,2024,Hybrid,Manual,29.11
+Kia Optima,Kia,1029,2000,25946,2021,Hybrid,CVT,29.77
+Tesla Model 3,Tesla,159,3500,74760,2022,Hybrid,CVT,30.75
+GMC Sierra,GMC,846,5000,66606,2023,Petrol,Manual,23.25
+Tesla Model Y,Tesla,415,2000,47717,2021,Petrol,Automatic,23.02
+Kia Optima,Kia,747,1800,45291,2021,Petrol,Automatic,12.28
+Ford Explorer,Ford,1399,1500,50051,2022,Electric,Automatic,85.92
+Chevrolet Equinox,Chevrolet,859,1800,32445,2019,Diesel,Automatic,22.35
+Ford Explorer,Ford,1945,1500,38333,2021,Electric,Manual,104.47
+Nissan Rogue,Nissan,1318,2400,54576,2018,Diesel,Manual,13.35
+Ford Explorer,Ford,1376,1500,31365,2019,Diesel,CVT,14.96
+Mazda CX-5,Mazda,209,1500,57564,2024,Electric,CVT,89.89
+Ford Mustang,Ford,614,1800,30902,2019,Electric,CVT,102.78
+Kia Optima,Kia,1175,3000,59736,2020,Diesel,Automatic,14.7
+Ford F-150,Ford,1253,3000,41198,2019,Diesel,Automatic,23.16
+Nissan Rogue,Nissan,282,2400,40004,2020,Hybrid,Manual,22.7
+Ford Explorer,Ford,1133,2000,37455,2020,Petrol,Manual,13.91
+Ford Mustang,Ford,2166,2000,43881,2019,Hybrid,Manual,25.75
+Toyota Prius,Toyota,1399,1200,37092,2020,Electric,CVT,93.69
+Honda Accord,Honda,1961,3000,50771,2018,Electric,CVT,80.48
+Ford F-150,Ford,1433,3000,64456,2020,Hybrid,Manual,23.42
+Toyota Prius,Toyota,1244,3500,51437,2024,Diesel,Automatic,21.54
+Honda Accord,Honda,1403,5000,92986,2023,Petrol,CVT,21.91
+Ford F-150,Ford,763,2400,39246,2021,Hybrid,Automatic,26.12
+Mazda CX-5,Mazda,1707,1800,47988,2020,Electric,Automatic,85.64
+Toyota Prius,Toyota,984,5000,45489,2024,Petrol,Automatic,22.38
+GMC Sierra,GMC,239,4000,62777,2022,Petrol,Manual,15.14
+Ford Explorer,Ford,1038,5000,73259,2022,Petrol,Automatic,17.06
+Hyundai Elantra,Hyundai,809,3500,75841,2019,Diesel,Manual,12.01
+Tesla Model Y,Tesla,715,1200,70062,2022,Petrol,Manual,12.03
+Ford Mustang,Ford,320,2400,52009,2021,Electric,CVT,89.13
+Toyota Prius,Toyota,404,3000,45752,2021,Diesel,Manual,19.55
+Chevrolet Equinox,Chevrolet,1225,3500,63741,2020,Diesel,CVT,24.07
+Nissan Rogue,Nissan,1795,4000,71705,2021,Petrol,Automatic,18.41
+Toyota RAV4,Toyota,1792,1800,48354,2020,Hybrid,Manual,31.71
+Toyota RAV4,Toyota,654,5000,50454,2018,Electric,Manual,113.82
+Hyundai Elantra,Hyundai,893,1800,51956,2020,Hybrid,Automatic,27.46
+Honda Accord,Honda,964,2000,36698,2022,Diesel,Automatic,20.75
+Toyota Prius,Toyota,642,1800,35511,2019,Petrol,CVT,21.14
+Ford Explorer,Ford,1838,3500,70427,2023,Diesel,CVT,24.94
+Tesla Model 3,Tesla,470,1500,87578,2018,Diesel,CVT,15.59
+Toyota Prius,Toyota,166,4000,65725,2019,Petrol,CVT,21.02
+Ford F-150,Ford,1228,3000,58197,2019,Petrol,Manual,16.14
+Mazda CX-5,Mazda,1014,1500,42528,2021,Petrol,Automatic,15.91
+Tesla Model Y,Tesla,544,2400,64860,2024,Diesel,CVT,23.77
+Toyota RAV4,Toyota,604,2000,24352,2024,Electric,CVT,85.53
+Toyota RAV4,Toyota,1503,1500,44176,2023,Electric,Manual,103.93
+Nissan Rogue,Nissan,964,1200,37622,2023,Petrol,Automatic,16.05
+Hyundai Elantra,Hyundai,1887,4000,63817,2020,Diesel,CVT,24.12
+Chevrolet Equinox,Chevrolet,261,2000,30619,2019,Hybrid,Manual,32.24
+Kia Optima,Kia,253,3500,46025,2023,Diesel,Manual,12.85
+GMC Sierra,GMC,1062,1500,30307,2024,Diesel,CVT,16.22
+Kia Optima,Kia,1379,2400,49564,2020,Hybrid,CVT,34.2
+GMC Sierra,GMC,1776,1800,38099,2019,Hybrid,Manual,23.51
+Kia Optima,Kia,1510,3500,58760,2023,Diesel,Automatic,20.31
+Tesla Model Y,Tesla,467,1200,52960,2024,Petrol,CVT,18.73
+Ford Mustang,Ford,1430,1200,50380,2019,Petrol,Automatic,14.25
+GMC Sierra,GMC,704,1500,31307,2023,Diesel,Manual,16.31
+GMC Sierra,GMC,1466,3000,37637,2021,Petrol,Manual,21.86
+Kia Optima,Kia,1032,4000,77484,2018,Diesel,Manual,13.95
+Toyota RAV4,Toyota,1476,2000,51051,2024,Petrol,Manual,12.59
+Ford Explorer,Ford,1818,3500,45290,2019,Electric,Manual,110.1
+Toyota Prius,Toyota,301,1200,22416,2021,Petrol,Manual,15.01
+Ford Explorer,Ford,330,5000,90793,2020,Diesel,CVT,13.12
+Ford F-150,Ford,2266,2400,48336,2019,Petrol,CVT,24.93
+Ford F-150,Ford,1210,2000,28935,2021,Diesel,Automatic,20.39
+Toyota Prius,Toyota,814,2400,38001,2020,Petrol,Automatic,12.18
+Nissan Rogue,Nissan,631,4000,82330,2022,Electric,Manual,95.74
+Toyota Prius,Toyota,1261,1800,54797,2021,Electric,Automatic,100.35
+Mazda CX-5,Mazda,1764,3000,31044,2020,Hybrid,Manual,34.45
+Nissan Rogue,Nissan,374,1500,54531,2021,Electric,Manual,114.81
+Kia Optima,Kia,574,2400,44103,2019,Diesel,Manual,13.25
+Toyota RAV4,Toyota,1851,3500,62521,2022,Hybrid,Automatic,20.88
+Nissan Rogue,Nissan,237,1500,41313,2024,Hybrid,Manual,25.49
+Ford Explorer,Ford,832,5000,87568,2019,Petrol,Automatic,13.78
+Mazda CX-5,Mazda,1533,5000,50023,2023,Petrol,Manual,16.77
+Tesla Model 3,Tesla,548,1500,37578,2022,Electric,Automatic,85.48
+Toyota RAV4,Toyota,1316,1500,49243,2020,Diesel,Manual,15.9
+Kia Sportage,Kia,1986,2400,31638,2018,Diesel,CVT,22.23
+Ford Explorer,Ford,1121,1800,32343,2018,Diesel,Manual,17.21
+Nissan Rogue,Nissan,455,2400,33042,2020,Electric,Manual,119.15
+Mazda CX-5,Mazda,1311,1800,27521,2023,Electric,Manual,107.47
+Kia Sportage,Kia,653,3000,45620,2018,Electric,Automatic,86.24
+Mazda CX-5,Mazda,464,2400,34759,2018,Petrol,Automatic,22.24
+Toyota RAV4,Toyota,686,3500,31856,2020,Diesel,Manual,15.12
+Ford F-150,Ford,2584,4000,73294,2019,Electric,CVT,109.81
+Toyota Prius,Toyota,1096,2400,39657,2021,Petrol,Manual,22.18
+Honda Accord,Honda,535,5000,71613,2024,Electric,Automatic,108.6
+Chevrolet Equinox,Chevrolet,1354,2000,51466,2024,Diesel,Automatic,22.54
+Kia Sportage,Kia,426,3000,41418,2021,Hybrid,CVT,28.07
+Hyundai Elantra,Hyundai,1259,3000,68248,2024,Petrol,Manual,24.33
+Chevrolet Equinox,Chevrolet,1378,2400,25500,2018,Electric,Manual,100.16
+Toyota Prius,Toyota,1306,3500,58493,2021,Petrol,Manual,20.96
+Ford Mustang,Ford,1360,2000,50608,2023,Diesel,CVT,15.81
+Tesla Model Y,Tesla,536,3500,76940,2024,Electric,Automatic,93.12
+GMC Sierra,GMC,2166,1500,41614,2021,Electric,Manual,93.83
+Tesla Model 3,Tesla,413,3000,61568,2020,Petrol,CVT,23.28
+Ford Mustang,Ford,564,4000,50820,2023,Electric,Manual,86.26
+Ford Mustang,Ford,1655,3000,40102,2021,Petrol,CVT,24.13
+Kia Sportage,Kia,441,2400,38604,2023,Hybrid,Manual,23.44
+Ford Mustang,Ford,990,1800,38982,2020,Hybrid,Automatic,32.55
+Tesla Model Y,Tesla,616,3500,80080,2022,Hybrid,Automatic,27.08
+GMC Sierra,GMC,1198,4000,53712,2021,Electric,CVT,91.69
+Nissan Rogue,Nissan,788,5000,51498,2021,Diesel,Manual,18.79
+Toyota RAV4,Toyota,1311,1200,27481,2021,Diesel,Manual,21.26
+Tesla Model Y,Tesla,160,2000,96673,2024,Diesel,Automatic,15.08
+GMC Sierra,GMC,1118,5000,61992,2021,Electric,Automatic,102.72
+Toyota RAV4,Toyota,478,1800,23785,2018,Petrol,Automatic,12.0
+Hyundai Elantra,Hyundai,884,2000,23265,2018,Electric,CVT,93.85
+Ford F-150,Ford,981,5000,42989,2022,Hybrid,CVT,29.24
+GMC Sierra,GMC,948,1800,65811,2021,Petrol,CVT,20.72
+Honda Accord,Honda,1889,4000,40160,2018,Hybrid,Manual,24.11
+Ford F-150,Ford,1685,1800,60020,2021,Hybrid,Manual,20.5
+Chevrolet Equinox,Chevrolet,655,2000,65458,2018,Electric,Manual,116.46
+Toyota Prius,Toyota,673,1500,21792,2021,Hybrid,Manual,24.91
+Nissan Rogue,Nissan,560,1800,44578,2018,Diesel,CVT,14.1
+Nissan Rogue,Nissan,1948,1200,35477,2021,Diesel,CVT,15.28
+Ford Explorer,Ford,2429,1500,34612,2024,Petrol,Manual,22.26
+Tesla Model Y,Tesla,375,4000,75455,2018,Hybrid,CVT,20.73
+Honda Accord,Honda,1204,2000,39736,2024,Hybrid,Manual,32.85
+Kia Optima,Kia,879,5000,49015,2021,Electric,Manual,99.11
+Chevrolet Equinox,Chevrolet,1256,1500,60896,2022,Hybrid,CVT,26.58
+Tesla Model Y,Tesla,413,4000,68507,2022,Hybrid,Automatic,23.52
+Nissan Rogue,Nissan,1364,2400,55355,2018,Petrol,Manual,24.36
+Toyota RAV4,Toyota,1859,1200,22994,2019,Hybrid,Automatic,24.95
+Toyota RAV4,Toyota,585,4000,64832,2021,Hybrid,Manual,22.51
+Chevrolet Equinox,Chevrolet,1533,1500,31053,2022,Diesel,CVT,19.02
+GMC Sierra,GMC,1107,3500,49607,2020,Diesel,Automatic,21.69
+Tesla Model 3,Tesla,108,1800,69746,2020,Petrol,Automatic,24.57
+Chevrolet Equinox,Chevrolet,704,2400,44226,2019,Diesel,Automatic,18.47
+Tesla Model 3,Tesla,849,1200,62660,2021,Petrol,CVT,20.6
+Ford F-150,Ford,278,3500,55065,2022,Petrol,CVT,22.86
+GMC Sierra,GMC,200,1800,54496,2022,Hybrid,Automatic,33.51
+GMC Sierra,GMC,753,3500,68332,2024,Petrol,CVT,24.08
+Ford F-150,Ford,1323,3000,46215,2022,Electric,CVT,97.76
+Ford Mustang,Ford,548,3500,58281,2018,Petrol,CVT,17.26
+Tesla Model Y,Tesla,538,2000,44771,2018,Electric,CVT,95.34
+Chevrolet Equinox,Chevrolet,794,5000,57867,2023,Diesel,Automatic,24.44
+Toyota RAV4,Toyota,1240,2400,43026,2023,Petrol,CVT,19.05
+Ford F-150,Ford,848,1200,34865,2020,Hybrid,CVT,25.24
+Chevrolet Equinox,Chevrolet,1128,3000,55792,2018,Hybrid,Automatic,24.93
+Mazda CX-5,Mazda,1202,5000,75731,2019,Diesel,CVT,24.72
+Toyota RAV4,Toyota,367,2400,33650,2024,Electric,Manual,104.11
+Ford Mustang,Ford,681,2400,48423,2021,Hybrid,Manual,22.38
+Ford Explorer,Ford,1304,1500,31920,2023,Hybrid,Manual,22.45
+Kia Sportage,Kia,733,4000,78677,2021,Diesel,Manual,22.6
+Chevrolet Equinox,Chevrolet,1819,3500,41947,2018,Diesel,Automatic,18.69
+GMC Sierra,GMC,2549,3500,61216,2024,Petrol,CVT,21.71
+Honda Accord,Honda,1269,4000,54356,2022,Diesel,Manual,21.45
+Ford Explorer,Ford,746,1800,38606,2021,Hybrid,CVT,23.14
+Tesla Model Y,Tesla,210,1200,58887,2023,Hybrid,CVT,22.78
+Tesla Model 3,Tesla,359,1800,83591,2021,Petrol,CVT,16.81
+Tesla Model 3,Tesla,189,4000,69511,2024,Electric,Manual,108.61
+Toyota Prius,Toyota,1600,3000,53034,2024,Diesel,CVT,12.45
+Hyundai Elantra,Hyundai,568,1500,53918,2021,Diesel,Manual,17.8
+Honda Accord,Honda,473,3500,45482,2022,Electric,Automatic,117.85
+Toyota RAV4,Toyota,672,4000,62138,2019,Petrol,Manual,18.6
+Toyota Prius,Toyota,2578,3500,75150,2018,Hybrid,Manual,29.01
+Hyundai Elantra,Hyundai,868,4000,44912,2020,Electric,Automatic,106.49
+GMC Sierra,GMC,210,3000,50538,2023,Petrol,Automatic,21.81
+Nissan Rogue,Nissan,744,3500,55488,2018,Electric,Manual,81.17
+Ford Mustang,Ford,1585,4000,82632,2024,Diesel,Manual,19.32
+Toyota RAV4,Toyota,1270,1200,49283,2020,Electric,Manual,89.31
+Kia Optima,Kia,377,4000,34451,2022,Hybrid,Automatic,34.41
+Hyundai Elantra,Hyundai,1509,1200,28131,2022,Hybrid,Automatic,20.16
+Mazda CX-5,Mazda,898,1200,33878,2018,Petrol,Manual,15.25
+Ford Explorer,Ford,1010,1200,56209,2020,Diesel,Manual,15.07
+Chevrolet Equinox,Chevrolet,1225,1500,66928,2021,Diesel,Manual,22.94
+Honda Accord,Honda,224,2400,37209,2022,Diesel,Automatic,18.36
+Ford Explorer,Ford,1429,3000,28462,2021,Hybrid,Manual,33.21
+Hyundai Elantra,Hyundai,593,2400,52039,2024,Hybrid,Manual,24.49
+Tesla Model 3,Tesla,854,1500,94737,2021,Diesel,Automatic,21.62
+Ford Mustang,Ford,1176,5000,55691,2021,Electric,Automatic,86.11
+Hyundai Elantra,Hyundai,677,1800,30380,2020,Electric,Manual,104.71
+Ford Mustang,Ford,1277,1500,39244,2022,Petrol,Manual,20.04
+Tesla Model Y,Tesla,242,1500,57460,2019,Petrol,Manual,12.8
+Nissan Rogue,Nissan,1346,2000,46886,2022,Electric,CVT,98.49
+Honda Accord,Honda,912,3000,68499,2021,Electric,Automatic,115.25
+Tesla Model Y,Tesla,713,1800,44670,2020,Diesel,CVT,15.96
+Toyota Prius,Toyota,1949,2400,71977,2018,Diesel,Manual,22.84
+Nissan Rogue,Nissan,549,2400,41627,2020,Hybrid,Automatic,25.27
+Toyota Prius,Toyota,525,5000,84509,2019,Diesel,Automatic,13.07
+Honda Accord,Honda,1517,2400,38578,2023,Hybrid,Manual,21.89
+Ford Explorer,Ford,2382,3000,56745,2021,Diesel,CVT,19.36
+Hyundai Elantra,Hyundai,584,2000,54307,2023,Petrol,Automatic,20.38
+Ford F-150,Ford,1217,5000,36139,2019,Petrol,Automatic,22.5
+Chevrolet Equinox,Chevrolet,313,3500,56846,2022,Diesel,Automatic,12.2
+Hyundai Elantra,Hyundai,820,2400,49957,2024,Petrol,Manual,15.26
+GMC Sierra,GMC,2185,1200,39106,2020,Diesel,Manual,17.83
+Chevrolet Equinox,Chevrolet,1233,3500,35417,2021,Electric,Manual,104.67
+Honda Accord,Honda,1057,1200,36023,2024,Electric,Manual,95.41
+GMC Sierra,GMC,237,2000,37529,2020,Hybrid,CVT,28.84
+Toyota RAV4,Toyota,1752,5000,63395,2020,Hybrid,CVT,28.92
+GMC Sierra,GMC,224,3000,32198,2022,Hybrid,Automatic,30.65
+Tesla Model Y,Tesla,411,4000,38931,2021,Electric,CVT,110.66
+Chevrolet Equinox,Chevrolet,265,1200,44124,2024,Diesel,CVT,12.88
+Nissan Rogue,Nissan,1688,4000,57193,2018,Petrol,CVT,17.33
+Nissan Rogue,Nissan,219,1500,37969,2020,Diesel,Manual,19.44
+Tesla Model Y,Tesla,803,2400,69808,2019,Diesel,CVT,13.45
+Kia Optima,Kia,1578,3500,35483,2020,Diesel,Automatic,14.95
+Nissan Rogue,Nissan,1586,1200,28517,2023,Hybrid,Automatic,32.32
+Ford Explorer,Ford,1291,1800,42932,2024,Diesel,Automatic,19.33
+Kia Sportage,Kia,284,1500,29274,2021,Petrol,Manual,24.23
+GMC Sierra,GMC,426,4000,36104,2020,Electric,Automatic,108.29
+Mazda CX-5,Mazda,726,3000,38178,2019,Electric,Automatic,104.83
+Kia Optima,Kia,443,1500,48170,2019,Petrol,Automatic,14.16
+Tesla Model 3,Tesla,619,3500,75480,2022,Diesel,Manual,13.8
+Nissan Rogue,Nissan,1281,1800,49620,2021,Diesel,Manual,23.63
+Ford F-150,Ford,1639,2400,34668,2018,Electric,Automatic,112.28
+Honda Accord,Honda,560,3500,34284,2019,Petrol,Automatic,13.94
+Kia Sportage,Kia,986,4000,55405,2023,Diesel,Manual,17.4
+GMC Sierra,GMC,378,4000,50086,2024,Hybrid,Automatic,33.74
+Mazda CX-5,Mazda,536,3500,57269,2022,Hybrid,Manual,21.94
+GMC Sierra,GMC,956,1500,61697,2022,Diesel,Manual,15.56
+GMC Sierra,GMC,2043,2000,65294,2024,Electric,Automatic,90.62
+Hyundai Elantra,Hyundai,239,2000,28857,2018,Diesel,Manual,12.21
+Nissan Rogue,Nissan,652,3500,49699,2023,Hybrid,Automatic,33.7
+Chevrolet Equinox,Chevrolet,2015,3500,45407,2018,Electric,Automatic,105.99
+Toyota Prius,Toyota,761,1500,29585,2023,Hybrid,Manual,21.21
+Tesla Model Y,Tesla,450,1500,89921,2020,Petrol,Automatic,13.75
+Toyota Prius,Toyota,887,3500,85237,2022,Diesel,Manual,12.59
+Mazda CX-5,Mazda,664,5000,82357,2019,Hybrid,Manual,24.0
+Hyundai Elantra,Hyundai,549,1800,38853,2018,Hybrid,Manual,21.41
+Honda Accord,Honda,828,1500,24458,2020,Electric,Automatic,84.0
+Chevrolet Equinox,Chevrolet,1565,5000,90787,2024,Electric,Manual,96.75
+Toyota RAV4,Toyota,523,3000,43861,2023,Diesel,Automatic,20.15
+Kia Sportage,Kia,1287,1500,47537,2023,Petrol,Automatic,15.56
+Ford Mustang,Ford,2169,1500,57315,2023,Petrol,Manual,20.97
+Kia Optima,Kia,772,1200,54774,2021,Diesel,Automatic,23.67
+Chevrolet Equinox,Chevrolet,1229,4000,33984,2023,Petrol,CVT,12.42
+GMC Sierra,GMC,1211,2400,37496,2020,Petrol,Automatic,24.05
+Kia Optima,Kia,323,3000,33053,2023,Electric,CVT,106.35
+GMC Sierra,GMC,1189,2000,43980,2021,Petrol,Automatic,24.27
+GMC Sierra,GMC,1751,3000,56504,2019,Diesel,Manual,21.85
+GMC Sierra,GMC,573,2400,52963,2022,Hybrid,Automatic,30.47
+Honda Accord,Honda,1237,1800,55164,2021,Electric,CVT,113.43
+Ford F-150,Ford,1614,1800,36078,2021,Hybrid,CVT,27.97
+Hyundai Elantra,Hyundai,1347,2400,58247,2024,Petrol,Manual,21.46
+Tesla Model 3,Tesla,432,3500,88747,2023,Electric,Manual,100.84
+Tesla Model Y,Tesla,384,3000,71513,2021,Diesel,CVT,23.76
+Toyota RAV4,Toyota,273,4000,51830,2023,Hybrid,Automatic,21.72
+Kia Sportage,Kia,995,4000,42147,2023,Petrol,Automatic,15.75
+Toyota RAV4,Toyota,482,5000,66043,2018,Petrol,Automatic,13.67
+Kia Sportage,Kia,1239,1800,69076,2022,Diesel,Automatic,12.2
+Hyundai Elantra,Hyundai,2116,2400,58012,2019,Diesel,Automatic,14.3
+Hyundai Elantra,Hyundai,882,5000,48975,2023,Electric,CVT,114.0
+Honda Accord,Honda,1990,1200,19366,2023,Hybrid,Automatic,26.73
+Ford Explorer,Ford,1949,5000,63770,2021,Diesel,CVT,13.31
+GMC Sierra,GMC,1212,1200,51024,2019,Electric,Manual,104.12
+Ford Explorer,Ford,538,1200,42280,2022,Petrol,Automatic,12.71
+Tesla Model 3,Tesla,503,4000,79023,2019,Diesel,Manual,17.64
+Ford F-150,Ford,284,5000,55151,2024,Hybrid,CVT,32.38
+Ford Explorer,Ford,822,3500,24591,2019,Diesel,Manual,24.29
+Kia Sportage,Kia,973,4000,55185,2020,Electric,Automatic,96.81
+Hyundai Elantra,Hyundai,679,3000,54098,2021,Diesel,Automatic,13.44
+GMC Sierra,GMC,825,2000,26171,2018,Hybrid,CVT,24.89
+GMC Sierra,GMC,978,1800,52212,2021,Petrol,CVT,18.72
+Toyota Prius,Toyota,397,5000,88569,2021,Electric,CVT,112.98
+Ford Mustang,Ford,1421,3000,47973,2024,Electric,CVT,109.98
+Ford Explorer,Ford,1685,1800,37374,2021,Petrol,CVT,21.77
+Toyota Prius,Toyota,1651,1200,23190,2021,Electric,Automatic,91.5
+Nissan Rogue,Nissan,209,3500,59193,2020,Petrol,Automatic,20.65
+Ford Mustang,Ford,1244,5000,41838,2019,Hybrid,CVT,31.6
+Nissan Rogue,Nissan,2156,2400,42880,2018,Diesel,Manual,18.38
+Ford Explorer,Ford,1734,3500,56885,2023,Electric,Automatic,88.54
+Kia Sportage,Kia,498,1200,63146,2018,Petrol,CVT,19.56
+Kia Sportage,Kia,301,2400,57125,2019,Diesel,CVT,24.14
+Kia Optima,Kia,1083,4000,58653,2023,Diesel,CVT,24.44
+Hyundai Elantra,Hyundai,1722,3000,40180,2021,Electric,Manual,88.19
+Kia Sportage,Kia,842,1500,34139,2023,Hybrid,CVT,23.18
+Nissan Rogue,Nissan,684,3000,34116,2024,Diesel,Manual,24.35
+Mazda CX-5,Mazda,1243,3500,41789,2023,Hybrid,CVT,24.9
+Tesla Model 3,Tesla,392,1800,65184,2018,Diesel,CVT,16.14
+Kia Sportage,Kia,1246,2400,75434,2023,Diesel,Automatic,20.18
+Mazda CX-5,Mazda,684,1800,55520,2024,Hybrid,CVT,34.73
+GMC Sierra,GMC,1904,1800,26088,2023,Petrol,Manual,18.47
+Kia Optima,Kia,1982,3500,39935,2023,Diesel,CVT,17.69
+Kia Optima,Kia,784,1800,54384,2020,Petrol,Automatic,20.55
+GMC Sierra,GMC,605,2000,32993,2019,Petrol,CVT,16.31
+Mazda CX-5,Mazda,1080,5000,84645,2023,Electric,Automatic,100.83
+Honda Accord,Honda,1579,3500,42465,2024,Hybrid,CVT,26.55
+Mazda CX-5,Mazda,492,5000,83877,2024,Diesel,CVT,13.28
+Kia Sportage,Kia,1318,1800,68268,2022,Diesel,Manual,22.04
+Kia Sportage,Kia,1566,1200,38121,2019,Hybrid,Manual,27.43
+Kia Optima,Kia,1065,4000,45371,2020,Diesel,Manual,23.1
+Mazda CX-5,Mazda,2024,2400,69031,2020,Hybrid,CVT,25.49
+Honda Accord,Honda,279,1200,28402,2019,Hybrid,Manual,33.67
+Nissan Rogue,Nissan,816,2400,47950,2022,Petrol,Manual,12.29
+Ford Mustang,Ford,1570,1500,59350,2020,Electric,CVT,82.47
+Chevrolet Equinox,Chevrolet,527,3500,38136,2024,Diesel,Automatic,20.65
+Kia Optima,Kia,1738,3500,57312,2020,Petrol,Automatic,24.52
+Mazda CX-5,Mazda,1586,4000,49760,2023,Petrol,CVT,24.04
+Ford Explorer,Ford,572,3000,36557,2024,Petrol,CVT,12.41
+Tesla Model 3,Tesla,375,2000,59667,2022,Diesel,CVT,21.67
+GMC Sierra,GMC,625,1500,48300,2021,Hybrid,CVT,29.73
+Ford F-150,Ford,1661,5000,50813,2024,Diesel,CVT,20.39
+Ford Explorer,Ford,504,5000,73830,2020,Electric,Automatic,113.62
+Ford Mustang,Ford,1439,2000,59004,2018,Hybrid,Automatic,28.22
+Toyota Prius,Toyota,1219,3000,36262,2020,Petrol,CVT,20.81
+Hyundai Elantra,Hyundai,1096,1200,27725,2019,Hybrid,CVT,27.54
+GMC Sierra,GMC,666,2000,40415,2023,Hybrid,Automatic,23.67
+Kia Optima,Kia,1543,5000,61723,2018,Electric,Manual,87.62
+Toyota Prius,Toyota,806,2400,81829,2024,Hybrid,Manual,20.81
+Tesla Model Y,Tesla,114,1800,69249,2019,Diesel,Manual,17.4
+Hyundai Elantra,Hyundai,1098,3500,55275,2021,Hybrid,Automatic,21.58
+Nissan Rogue,Nissan,1200,3500,50288,2020,Hybrid,Manual,30.13
+Hyundai Elantra,Hyundai,1722,1500,60023,2024,Petrol,Manual,21.13
+Honda Accord,Honda,1401,3500,21705,2023,Petrol,CVT,20.1
+Ford F-150,Ford,1319,4000,84528,2018,Electric,Automatic,95.63
+Mazda CX-5,Mazda,1380,5000,69316,2024,Hybrid,CVT,34.16
+Ford F-150,Ford,513,2000,42879,2022,Electric,Automatic,95.47
+GMC Sierra,GMC,664,1800,30281,2024,Electric,Automatic,119.73
+Nissan Rogue,Nissan,1425,2000,11295,2023,Petrol,Automatic,21.4
+Tesla Model Y,Tesla,657,3000,73367,2021,Petrol,CVT,18.79
+Ford F-150,Ford,2334,3500,71634,2021,Diesel,Manual,20.0
+Ford F-150,Ford,706,1800,53278,2020,Electric,CVT,111.15
+Toyota Prius,Toyota,1744,3000,35490,2023,Diesel,Automatic,21.56
+Ford Mustang,Ford,824,1500,40407,2024,Diesel,Automatic,13.45
+Kia Sportage,Kia,1739,2000,34114,2019,Diesel,CVT,19.89
+Toyota RAV4,Toyota,315,2000,37139,2024,Electric,CVT,99.3
+Chevrolet Equinox,Chevrolet,1730,3000,35858,2019,Diesel,Manual,13.88
+Tesla Model 3,Tesla,320,3500,63807,2018,Petrol,Automatic,18.32
+Toyota RAV4,Toyota,376,3500,46196,2021,Diesel,CVT,16.01
+Kia Optima,Kia,885,2000,53440,2022,Diesel,Automatic,20.03
+GMC Sierra,GMC,2326,5000,57713,2021,Electric,Automatic,119.78
+Toyota Prius,Toyota,433,1500,30432,2024,Hybrid,Automatic,28.91
+Ford F-150,Ford,1256,2400,50669,2023,Diesel,Automatic,22.78
+Hyundai Elantra,Hyundai,923,1800,32168,2023,Petrol,CVT,20.55
+Hyundai Elantra,Hyundai,1704,1500,54966,2018,Petrol,Automatic,16.6
+Tesla Model 3,Tesla,298,1800,54250,2019,Electric,Automatic,83.01
+Kia Optima,Kia,1964,2400,82412,2018,Electric,Manual,85.88
+Kia Sportage,Kia,1666,3500,67847,2022,Petrol,Automatic,16.54
+Honda Accord,Honda,1494,1500,60548,2020,Petrol,Manual,23.35
+Kia Optima,Kia,810,2400,54333,2019,Diesel,Manual,14.82
+Kia Sportage,Kia,684,5000,53060,2022,Petrol,CVT,17.83
+GMC Sierra,GMC,1115,1200,56923,2021,Diesel,CVT,13.87
+Kia Optima,Kia,1083,2400,34093,2022,Hybrid,Manual,31.19
+Kia Optima,Kia,1377,1200,33304,2021,Petrol,CVT,18.15
+Mazda CX-5,Mazda,2127,4000,58499,2024,Hybrid,CVT,31.21
+Kia Sportage,Kia,1222,3000,43798,2021,Petrol,Manual,23.95
+Toyota RAV4,Toyota,1230,4000,50764,2022,Hybrid,CVT,23.3
+GMC Sierra,GMC,862,3500,37516,2022,Hybrid,Automatic,25.6
+Toyota RAV4,Toyota,2227,1800,29462,2018,Electric,CVT,115.58
+Tesla Model 3,Tesla,163,1500,64638,2022,Diesel,Automatic,24.51
+Mazda CX-5,Mazda,1562,4000,51722,2021,Electric,Manual,96.01
+Toyota Prius,Toyota,284,4000,35668,2021,Electric,CVT,87.67
+Nissan Rogue,Nissan,391,1200,50189,2020,Petrol,Automatic,14.64
+Ford Mustang,Ford,1907,2400,36812,2022,Diesel,CVT,22.38
+Tesla Model Y,Tesla,567,3500,72449,2018,Electric,CVT,115.18
+Nissan Rogue,Nissan,1687,3500,63609,2024,Diesel,CVT,24.58
+Hyundai Elantra,Hyundai,1828,1500,49117,2021,Petrol,Manual,13.48
+Toyota RAV4,Toyota,1094,2000,47935,2018,Petrol,Automatic,24.01
+Toyota RAV4,Toyota,1700,1500,60771,2020,Petrol,Automatic,24.61
+Ford Mustang,Ford,1285,1200,60081,2019,Electric,Manual,86.98
+Nissan Rogue,Nissan,2684,3000,60573,2024,Electric,Manual,114.83
